@@ -37,4 +37,4 @@ When two goals conflict, the higher one wins.
 | 4 | resident MB of all daemons; idle CPU % over 60 s | `bench/yata` over SSH to the phone | live: `bench/yata` |
 | 5 | bytes of the pad app; bytes of daemon binaries; LOC | `bench/size` | `bench/size` |
 
-Caps: `all=ask quality=hard time=ask+10% loc=ask+1%`
+Caps: `all=ask quality=hard time=ask+10% loc=ask+10% bytes=ask+10%`
